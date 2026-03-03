@@ -1,0 +1,12 @@
+{
+  "video_url": "http://192.0.0.4:8080/video",
+  "confidence": 0.5,
+  "min_area": 50,
+  "frame_skip": 50,
+  "width": 1280,
+  "height": 720,
+  "enable_gps": false,
+  "latitude": 0.0,
+  "longitude": 0.0,
+  "altitude": 0.0
+}
